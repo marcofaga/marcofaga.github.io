@@ -5,75 +5,115 @@ permalink: /en/portfolio/
 author_profile: true
 ---
 
-<head>
-  <meta charset="UTF-8">
-  <style>
-    .tag {
-      display: inline-block;
-      background-color: #f0f3ff; /* azul claro de fundo */
-      color: #0044ff;            /* azul escuro no texto */
-      padding: 6px 12px;
-      border-radius: 20px;
-      /*font-family: sans-serif;*/
-      font-size: 12px;
-      margin-right: 8px;
-      margin-bottom:5px;
-      text-decoration: none;
-    }
-
-    .title {
-      font-size: 18px;
-      margin-top:10px;
-      margin-bottom:10px;
-    }
-
-    .short {
-      font-size: 15px;
-      margin-bottom:30px;
-      line-height: 1.8;
-    }
-
-    a {
-      color: #1f3a55;
-    }
-  </style>
-</head>
-
-
-<hr style="border: none; height: 1px; background-color: #ccc;">
-<img src="/images/port01.png" style="border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);" alt="Superior Tribunal Federal" >
-<p class="title"><a href="https://github.com/marcofaga/bert_bens_candidatos_tse" target="_blank" rel="noopener noreferrer"><b>Candidate Asset Categorization with Deep Learning (2006–2022)</b></a></p>
-<span class="tag">Python</span>
-<span class="tag">R</span>
-<span class="tag">BERT</span>
-<span class="tag">Transformer</span>
-<p class="short">Automated categorization of the asset database for candidates in Brazilian elections (2006–2022), using NLP and neural networks to standardize over 4 million TSE records. By fine‑tuning the BERTimbau model, it achieved 99.3 % accuracy in manual validation.</p>
-
-<hr style="border: none; height: 1px; background-color: #ccc;">
-
-<img src="/images/port03.png" style="border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);" alt="Mapas Eleitorais" >
-<p class="title"><a href="https://gv-cepesp.github.io/mapaseleitorais2023/" target="_blank" rel="noopener noreferrer"><b>Electoral Maps with R — Coda.Br 2023</b></a></p>
-<span class="tag">R</span>
-<span class="tag">GIS</span>
-<span class="tag">sf</span>
-<p class="short">Workshop presented at Coda.Br 2023 focused on the analysis and visualization of georeferenced electoral data using R. Participants learned to manipulate spatial data with the tidyverse and sf packages, linking electoral results to intramunicipal territories and producing thematic maps to explore voting patterns and political geography. Materials and lessons were developed in partnership with researchers Lucas Gelape and João Victor Guedes‑Neto.</p>
-
-<hr style="border: none; height: 1px; background-color: #ccc;">
-
-<img src="/images/port04.png" style="border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);" alt="WebScrap" >
-<p class="title"><a href="https://github.com/marcofaga/scrap_eleicoes_seade" target="_blank" rel="noopener noreferrer"><b>Historical Data Extraction from São Paulo Municipal Elections (1982–1996)</b></a></p>
-<span class="tag">Python</span>
-<span class="tag">Scrapy</span>
-<span class="tag">WebScrap</span>
-<p class="short">Automated collection of electoral data for São Paulo municipal elections (1982–1996) from the Fundação SEADE website using Python’s Scrapy. The extracted data were organized into structured files for mayoral and city council races, with IBGE and TSE codes and a variable dictionary to facilitate analysis.</p>
-
-<hr style="border: none; height: 1px; background-color: #ccc;">
-
-<img src="/images/port02.png" style="border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);" alt="R" >
-<p class="title"><a href="https://github.com/marcofaga/aula_dados_eleitorais_no_R" target="_blank" rel="noopener noreferrer"><b>Electoral Data Collection and Analysis with R</b></a></p>
-<span class="tag">R</span>
-<p class="short">A hands‑on introductory session in R focused on electoral data analysis for the 2014 presidential election. Students learned to import, clean, visualize, and merge TSE datasets with socioeconomic indicators, applying filters, aggregations, and statistical analyses.</p>
-
-
-
-
+<link rel="stylesheet" href="/assets/css/projetos.css">
+<div class="mf">
+<h2>Observatories</h2>
+<div class="mf-grade">
+<div class="mf-card">
+  <div class="mf-topo"><img src="/images/card-apagao.png" alt="Chart of the monthly frequency of power outages in São Paulo"></div>
+  <div class="mf-corpo">
+    <h3>Apagão-SP</h3>
+    <p class="mf-meta">2026 – present · own project</p>
+    <p>A public observatory of unplanned power outages in the city of São Paulo, with monthly editions, maps and interactive series. The R pipeline uses microdata from ANEEL, the Brazilian electricity regulator, since 2018 and calculates the duration (DEC) and frequency (FEC) of outages. A monitor checks for new data every day. The code is open.</p>
+    <p><a class="mf-link" href="https://maf-datascience.github.io/apagao-sp/">Visit the observatory (in Portuguese)</a></p>
+    <p class="mf-tags"><span>R</span><span>Quarto</span><span>ANEEL</span></p>
+  </div>
+</div>
+<div class="mf-card">
+  <div class="mf-topo"><strong>27</strong><span>Brazilian states tracked</span></div>
+  <div class="mf-corpo">
+    <h3>COVID-19 Observatory for Latin America</h3>
+    <p class="mf-meta">2020 – 2021 · University of Miami</p>
+    <p>In an international research consortium, I was responsible for the data on Brazil. I collected and analyzed the measures adopted by the 27 states against the pandemic and helped develop the interactive dashboard. The data led to articles in <em>BMJ Global Health</em> and <em>Scientific Data</em>.</p>
+    <p><a class="mf-link" href="https://observcovid.miami.edu/">Visit the observatory</a></p>
+    <p class="mf-tags"><span>Python</span><span>Web scraping</span><span>R</span></p>
+  </div>
+</div>
+</div>
+<h2>Public policy</h2>
+<div class="mf-grade">
+<div class="mf-card">
+  <div class="mf-topo"><strong>760+</strong><span>administrative cases turned into data</span></div>
+  <div class="mf-corpo">
+    <h3>Historical case data at CADE</h3>
+    <p class="mf-meta">2025 – 2026 · UNDP and CADE</p>
+    <p>To support audits by oversight bodies, I turned more than 760 old administrative case files from CADE, the Brazilian antitrust authority, into databases. Extraction used text recognition and language models, with human review of all results. I also wrote the data quality manual and presented it in a staff training session.</p>
+    <p class="mf-tags"><span>Python</span><span>OCR</span><span>LLM</span></p>
+  </div>
+</div>
+<div class="mf-card">
+  <div class="mf-topo"><strong>10,000+</strong><span>children tracked in 16 municipalities</span></div>
+  <div class="mf-corpo">
+    <h3>Territórios em Rede</h3>
+    <p class="mf-meta">2022 – 2024 · Cidade Escola Aprendiz and Fundação Vale</p>
+    <p>I led the data area of a program to reduce school dropout in 16 municipalities. I created the system that tracked the attendance of more than 10,000 children, using forms sent to schools, and the dashboards used by the technical and management teams.</p>
+    <p class="mf-tags"><span>R</span><span>Power BI</span><span>Monitoring</span></p>
+  </div>
+</div>
+<div class="mf-card">
+  <div class="mf-topo"><strong>3,000+</strong><span>field interviews</span></div>
+  <div class="mf-corpo">
+    <h3>Survey of street vendors in São Paulo</h3>
+    <p class="mf-meta">2025 · DIEESE and F&amp;F Consultoria</p>
+    <p>I programmed the questionnaire, with automated random selection, and the dashboards that mapped the progress of more than 3,000 interviews with street vendors in real time. I also handled data processing and delivery of the final dataset.</p>
+    <p class="mf-tags"><span>XLSForm</span><span>R</span><span>Dashboards</span></p>
+  </div>
+</div>
+</div>
+<h2>Elections</h2>
+<div class="mf-grade">
+<div class="mf-card">
+  <div class="mf-topo"><strong>4 million+</strong><span>asset declarations classified</span></div>
+  <div class="mf-corpo">
+    <h3>Assets of political candidates, 2006–2022</h3>
+    <p class="mf-meta">2024 – 2025 · FGV, CEPESPData</p>
+    <p>I classified more than 4 million asset declarations by candidates, written with no standard format, into six categories, using a neural network model for Portuguese (BERTimbau). In a sample of 900 records checked by hand, accuracy was 99.3%.</p>
+    <p><a class="mf-link" href="https://github.com/marcofaga/bert_bens_candidatos_tse">View the code</a></p>
+    <p class="mf-tags"><span>Python</span><span>R</span><span>BERT</span></p>
+  </div>
+</div>
+<div class="mf-card">
+  <div class="mf-topo"><strong>40+</strong><span>candidates served</span></div>
+  <div class="mf-corpo">
+    <h3>VotoMaps</h3>
+    <p class="mf-meta">2022 – 2024</p>
+    <p>A platform for electoral maps and reports that I created and developed, used by the campaigns of more than 40 candidates for state and federal deputy and city councilor in 2022 and 2024. It shows votes by polling place and combines them with voter profiles based on census tracts.</p>
+    <p><a class="mf-link" href="https://votomaps.com.br/">Visit the site (in Portuguese)</a></p>
+    <p class="mf-tags"><span>JavaScript</span><span>Mapbox</span><span>IBGE</span></p>
+  </div>
+</div>
+<div class="mf-card">
+  <div class="mf-topo"><img src="/images/port04.png" alt="Illustration of the data collection project"></div>
+  <div class="mf-corpo">
+    <h3>São Paulo municipal elections, 1982–1996</h3>
+    <p class="mf-meta">Open code</p>
+    <p>Automated collection of results for mayor and city council published by Fundação SEADE, organized into files with official municipality codes and a data dictionary.</p>
+    <p><a class="mf-link" href="https://github.com/marcofaga/scrap_eleicoes_seade">View the code</a></p>
+    <p class="mf-tags"><span>Python</span><span>Scrapy</span></p>
+  </div>
+</div>
+</div>
+<h2>Classes and workshops</h2>
+<div class="mf-grade">
+<div class="mf-card">
+  <div class="mf-topo"><img src="/images/port03.png" alt="Three maps of Brazil with election results by municipality"></div>
+  <div class="mf-corpo">
+    <h3>Electoral maps with R</h3>
+    <p class="mf-meta">2023 · Coda.Br, FGV CEPESP</p>
+    <p>A workshop at Coda.Br 2023 on analyzing and mapping electoral data, including within municipalities. The materials were prepared with Lucas Gelape and João Victor Guedes-Neto and are openly available.</p>
+    <p><a class="mf-link" href="https://gv-cepesp.github.io/mapaseleitorais2023/">View the materials (in Portuguese)</a></p>
+    <p class="mf-tags"><span>R</span><span>sf</span><span>GIS</span></p>
+  </div>
+</div>
+<div class="mf-card">
+  <div class="mf-topo"><img src="/images/port02.png" alt="Logo of the R language"></div>
+  <div class="mf-corpo">
+    <h3>Electoral data with R</h3>
+    <p class="mf-meta">Class</p>
+    <p>A hands-on introduction to R with data from the 2014 presidential election: importing, cleaning, visualizing and combining official electoral data with socioeconomic indicators.</p>
+    <p><a class="mf-link" href="https://github.com/marcofaga/aula_dados_eleitorais_no_R">View the materials (in Portuguese)</a></p>
+    <p class="mf-tags"><span>R</span></p>
+  </div>
+</div>
+</div>
+</div>

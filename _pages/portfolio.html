@@ -1,79 +1,119 @@
 ---
 layout: archive
-title: "Portfolio"
+title: "Portfólio"
 permalink: /portfolio/
 author_profile: true
 ---
 
-<head>
-  <meta charset="UTF-8">
-  <style>
-    .tag {
-      display: inline-block;
-      background-color: #f0f3ff; /* azul claro de fundo */
-      color: #0044ff;            /* azul escuro no texto */
-      padding: 6px 12px;
-      border-radius: 20px;
-      /*font-family: sans-serif;*/
-      font-size: 12px;
-      margin-right: 8px;
-      margin-bottom:5px;
-      text-decoration: none;
-    }
-
-    .title {
-      font-size: 18px;
-      margin-top:10px;
-      margin-bottom:10px;
-    }
-
-    .short {
-      font-size: 15px;
-      margin-bottom:30px;
-      line-height: 1.8;
-    }
-
-    a {
-      color: #1f3a55;
-    }
-  </style>
-</head>
-
-
-<hr style="border: none; height: 1px; background-color: #ccc;">
-<img src="/images/port01.png" style="border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);" alt="Superior Tribunal Federal" >
-<p class="title"><a href="https://github.com/marcofaga/bert_bens_candidatos_tse" target="_blank" rel="noopener noreferrer"><b>Categorização de Bens de Candidatos com Deep Learning (2006–2022)</b></a></p>
-<span class="tag">Python</span>
-<span class="tag">R</span>
-<span class="tag">BERT</span>
-<span class="tag">Transformer</span>
-<p class="short">Projeto de categorização automatizada da base de bens de candidatos(as) nas eleições brasileiras (2006–2022), utilizando NLP e redes neurais para padronizar mais de 4 milhões de registros do TSE. Com fine-tuning do modelo BERTimbau, alcançou 99,3% de acurácia em validação manual.</p>
-
-<hr style="border: none; height: 1px; background-color: #ccc;">
-
-<img src="/images/port03.png" style="border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);" alt="Mapas Eleitorais" >
-<p class="title"><a href="https://gv-cepesp.github.io/mapaseleitorais2023/" target="_blank" rel="noopener noreferrer"><b>Mapas Eleitorais com R — Coda.Br 2023</b></a></p>
-<span class="tag">R</span>
-<span class="tag">GIS</span>
-<span class="tag">sf</span>
-<p class="short">Workshop ministrado no Coda.Br 2023 com foco na análise e visualização de dados eleitorais georreferenciados utilizando R. Os participantes aprenderam a manipular dados espaciais com os pacotes tidyverse e sf, associando resultados eleitorais a territórios intramunicipais e produzindo mapas temáticos para explorar padrões de votação e geografia política. Material e aulas elaborados em parceria com os pesquisadores Lucas Gelape e João Victor Guedes-Neto.</p>
-
-<hr style="border: none; height: 1px; background-color: #ccc;">
-
-<img src="/images/port04.png" style="border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);" alt="WebScrap" >
-<p class="title"><a href="https://github.com/marcofaga/scrap_eleicoes_seade" target="_blank" rel="noopener noreferrer"><b>Extração de Dados Históricos das Eleições Municipais Paulistas (1982–1996)</b></a></p>
-<span class="tag">Python</span>
-<span class="tag">Scrapy</span>
-<span class="tag">WebScrap</span>
-<p class="short">Coleta automatizada de dados eleitorais das eleições municipais de São Paulo (1982–1996) a partir do site da Fundação SEADE, utilizando Scrapy em Python. Os dados extraídos foram organizados em arquivos estruturados para prefeito e vereador, com inclusão de códigos IBGE e TSE e dicionário de variáveis para facilitar a análise.</p>
-
-<hr style="border: none; height: 1px; background-color: #ccc;">
-
-<img src="/images/port02.png" style="border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);" alt="R" >
-<p class="title"><a href="https://github.com/marcofaga/aula_dados_eleitorais_no_R" target="_blank" rel="noopener noreferrer"><b>Captação e Análise de Dados Eleitorais com R</b></a></p>
-<span class="tag">R</span>
-<p class="short">Aula prática de introdução ao R aplicada à análise de dados eleitorais, com foco na eleição presidencial de 2014. Os alunos aprenderam a importar, tratar, visualizar e cruzar dados do TSE com indicadores socioeconômicos, aplicando filtros, agregações e análise estatística.</p>
-
-
-
-
+<link rel="stylesheet" href="/assets/css/projetos.css">
+<div class="mf">
+<h2>Observatórios</h2>
+<div class="mf-grade">
+<div class="mf-card">
+  <div class="mf-topo"><img src="/images/card-apagao.png" alt="Gráfico da frequência mensal de interrupções de energia em São Paulo"></div>
+  <div class="mf-corpo">
+    <h3>Apagão-SP</h3>
+    <p class="mf-meta">2026 – atual · projeto próprio</p>
+    <p>Observatório público sobre as interrupções não programadas de energia na cidade de São Paulo, com edições mensais, mapas e séries interativas. O processamento em R usa os microdados da ANEEL desde 2018 e calcula a duração (DEC) e a frequência (FEC) das interrupções. Um monitor verifica todos os dias se há dados novos. O código é aberto.</p>
+    <p><a class="mf-link" href="https://maf-datascience.github.io/apagao-sp/">Ver o observatório</a></p>
+    <p class="mf-tags"><span>R</span><span>Quarto</span><span>ANEEL</span></p>
+  </div>
+</div>
+<div class="mf-card">
+  <div class="mf-topo"><strong>27</strong><span>estados brasileiros acompanhados</span></div>
+  <div class="mf-corpo">
+    <h3>Observatório da COVID-19 na América Latina</h3>
+    <p class="mf-meta">2020 – 2021 · University of Miami</p>
+    <p>Em um consórcio internacional de pesquisadores, fui responsável pelos dados do Brasil. Coletei e analisei as medidas dos 27 estados contra a pandemia e ajudei a desenvolver o painel interativo. Os dados deram origem a artigos na <em>BMJ Global Health</em> e na <em>Scientific Data</em>.</p>
+    <p><a class="mf-link" href="https://observcovid.miami.edu/">Ver o observatório</a></p>
+    <p class="mf-tags"><span>Python</span><span>Web scraping</span><span>R</span></p>
+  </div>
+</div>
+</div>
+<h2>Políticas públicas</h2>
+<div class="mf-grade">
+<div class="mf-card">
+  <div class="mf-topo"><strong>760+</strong><span>processos administrativos transformados em dados</span></div>
+  <div class="mf-corpo">
+    <h3>Dados históricos do CADE</h3>
+    <p class="mf-meta">2025 – 2026 · PNUD e CADE</p>
+    <p>Para apoiar auditorias de órgãos de controle, transformei mais de 760 processos administrativos antigos do CADE, o órgão de defesa da concorrência, em bancos de dados. A extração usou reconhecimento de texto e modelos de linguagem, com conferência humana de todos os resultados. Também escrevi o manual de qualidade de dados e o apresentei em uma capacitação da equipe.</p>
+    <p class="mf-tags"><span>Python</span><span>OCR</span><span>LLM</span></p>
+  </div>
+</div>
+<div class="mf-card">
+  <div class="mf-topo"><strong>10 mil+</strong><span>crianças acompanhadas em 16 municípios</span></div>
+  <div class="mf-corpo">
+    <h3>Territórios em Rede</h3>
+    <p class="mf-meta">2022 – 2024 · Cidade Escola Aprendiz e Fundação Vale</p>
+    <p>Liderei a área de dados de um programa contra a evasão escolar em 16 municípios. Criei o sistema que acompanhava a frequência de mais de 10 mil crianças, com formulários enviados às escolas, e os painéis usados pelas equipes técnicas e de gestão.</p>
+    <p class="mf-tags"><span>R</span><span>Power BI</span><span>Monitoramento</span></p>
+  </div>
+</div>
+<div class="mf-card">
+  <div class="mf-topo"><strong>3 mil+</strong><span>entrevistas de campo</span></div>
+  <div class="mf-corpo">
+    <h3>Pesquisa com ambulantes de São Paulo</h3>
+    <p class="mf-meta">2025 · DIEESE e F&amp;F Consultoria</p>
+    <p>Programei o questionário, com sorteio automático dos entrevistados, e os painéis que mostravam no mapa, em tempo real, o andamento de mais de 3 mil entrevistas com vendedores ambulantes. Também cuidei do tratamento e da entrega da base final.</p>
+    <p class="mf-tags"><span>XLSForm</span><span>R</span><span>Dashboards</span></p>
+  </div>
+</div>
+</div>
+<h2>Eleições</h2>
+<div class="mf-grade">
+<div class="mf-card">
+  <div class="mf-topo"><strong>4 milhões+</strong><span>declarações de bens classificadas</span></div>
+  <div class="mf-corpo">
+    <h3>Bens de candidatos, 2006 a 2022</h3>
+    <p class="mf-meta">2024 – 2025 · FGV, CEPESPData</p>
+    <p>Classifiquei em seis categorias mais de 4 milhões de declarações de bens de candidatos, escritas sem padrão, com um modelo de rede neural para o português (BERTimbau). Em uma amostra de 900 registros conferida à mão, o acerto foi de 99,3%.</p>
+    <p><a class="mf-link" href="https://github.com/marcofaga/bert_bens_candidatos_tse">Ver o código</a></p>
+    <p class="mf-tags"><span>Python</span><span>R</span><span>BERT</span></p>
+  </div>
+</div>
+<div class="mf-card">
+  <div class="mf-topo"><strong>40+</strong><span>candidatos atendidos</span></div>
+  <div class="mf-corpo">
+    <h3>VotoMaps</h3>
+    <p class="mf-meta">2022 – 2024</p>
+    <p>Plataforma de mapas e relatórios eleitorais que criei e desenvolvi, usada por campanhas de mais de 40 candidatos a deputado e vereador em 2022 e 2024. Mostra a votação por local e cruza os votos com o perfil do eleitorado, a partir dos setores censitários do IBGE.</p>
+    <p><a class="mf-link" href="https://votomaps.com.br/">Ver o site</a></p>
+    <p class="mf-tags"><span>JavaScript</span><span>Mapbox</span><span>IBGE</span></p>
+  </div>
+</div>
+<div class="mf-card">
+  <div class="mf-topo"><img src="/images/port04.png" alt="Ilustração do projeto de coleta de dados"></div>
+  <div class="mf-corpo">
+    <h3>Eleições municipais paulistas, 1982 a 1996</h3>
+    <p class="mf-meta">Código aberto</p>
+    <p>Coleta automatizada dos resultados para prefeito e vereador publicados pela Fundação SEADE, organizados em arquivos com os códigos do IBGE e do TSE e dicionário de variáveis.</p>
+    <p><a class="mf-link" href="https://github.com/marcofaga/scrap_eleicoes_seade">Ver o código</a></p>
+    <p class="mf-tags"><span>Python</span><span>Scrapy</span></p>
+  </div>
+</div>
+</div>
+<h2>Aulas e oficinas</h2>
+<div class="mf-grade">
+<div class="mf-card">
+  <div class="mf-topo"><img src="/images/port03.png" alt="Três mapas do Brasil com resultados eleitorais por município"></div>
+  <div class="mf-corpo">
+    <h3>Mapas eleitorais com R</h3>
+    <p class="mf-meta">2023 · Coda.Br, FGV CEPESP</p>
+    <p>Oficina na Coda.Br 2023 sobre análise e mapas de dados eleitorais, inclusive dentro dos municípios. O material foi feito em parceria com Lucas Gelape e João Victor Guedes-Neto e está aberto.</p>
+    <p><a class="mf-link" href="https://gv-cepesp.github.io/mapaseleitorais2023/">Ver o material</a></p>
+    <p class="mf-tags"><span>R</span><span>sf</span><span>GIS</span></p>
+  </div>
+</div>
+<div class="mf-card">
+  <div class="mf-topo"><img src="/images/port02.png" alt="Logotipo da linguagem R"></div>
+  <div class="mf-corpo">
+    <h3>Dados eleitorais com R</h3>
+    <p class="mf-meta">Aula</p>
+    <p>Aula prática de introdução ao R com dados da eleição presidencial de 2014: importar, tratar, visualizar e cruzar os dados do TSE com indicadores socioeconômicos.</p>
+    <p><a class="mf-link" href="https://github.com/marcofaga/aula_dados_eleitorais_no_R">Ver o material</a></p>
+    <p class="mf-tags"><span>R</span></p>
+  </div>
+</div>
+</div>
+</div>
